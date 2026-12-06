@@ -1,6 +1,6 @@
 # Informe del catalogo, ciclo 17
 
-Corrida: 2026-12-05 18:08 UTC. Resultado: **PUBLICADO**.
+Corrida: 2026-12-06 17:59 UTC. Resultado: **PUBLICADO**.
 
 Productos: 1603 (Avon 706, Natura 897). Suma de precios: 40378825.
 
