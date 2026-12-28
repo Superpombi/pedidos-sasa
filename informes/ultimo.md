@@ -1,6 +1,8 @@
-# Informe del catalogo, ciclo 17
+# Informe del catalogo, ciclo 2
 
-Resultado: **NO PUBLICADO**
+Corrida: 2026-12-28 14:01 UTC. Resultado: **PUBLICADO**.
 
-## Error
-- No se pudo leer la revista: page.waitForFunction: Timeout 120000ms exceeded.
+Productos: 1472 (Avon 686, Natura 786). Suma de precios: 38207425.
+
+## Avisos
+- Ciclo nuevo (17 -> 2): no se comparan cantidades contra el catalogo anterior.
